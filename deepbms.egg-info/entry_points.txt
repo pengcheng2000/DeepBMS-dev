@@ -1,0 +1,2 @@
+[console_scripts]
+deepbms = deepbms.cli:app

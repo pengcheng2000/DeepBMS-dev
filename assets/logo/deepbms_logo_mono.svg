@@ -1,0 +1,9 @@
+<svg width="720" height="240" viewBox="0 0 720 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="DeepBMS logo monochrome">
+  <rect x="16" y="16" width="208" height="208" rx="42" fill="#111111"/>
+  <path d="M64 120c0-33 27-60 60-60h12v28h-12c-18 0-32 14-32 32s14 32 32 32h12v28h-12c-33 0-60-27-60-60z" fill="#FFFFFF"/>
+  <path d="M140 72h22c30 0 54 24 54 54s-24 54-54 54h-22v-24h22c17 0 30-13 30-30s-13-30-30-30h-22V72z" fill="#FFFFFF"/>
+  <circle cx="120" cy="120" r="10" fill="#111111" stroke="#FFFFFF" stroke-width="4"/>
+  <rect x="112" y="44" width="16" height="14" rx="2" fill="#FFFFFF"/>
+  <text x="252" y="128" font-family="Avenir Next, Segoe UI, Arial" font-size="72" font-weight="700" fill="#111111">DeepBMS</text>
+  <text x="256" y="166" font-family="Avenir Next, Segoe UI, Arial" font-size="24" fill="#444444">AI-Powered Battery Software Automation</text>
+</svg>
